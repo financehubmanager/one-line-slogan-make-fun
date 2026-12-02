@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 4,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are valid make.fun slogans and neither copies a famous brand."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is catchier and easier to remember with its parallel phrasing and brand name."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter by a few characters while remaining one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is punchier and more repeatable due to its rhythmic structure."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's 'USDC talks' twist is more original than B's generic description."
+    }
+   ],
+   "reason": "A is a clearer, catchier, shorter, and more repeatable slogan for make.fun, while B is a generic descriptive line. The first differing criterion is catchiness/memorability.",
+   "tokens": 3045
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both function as make.fun slogans and neither copies a famous brand."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B's parallel phrasing and brand name make it catchier and more memorable."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is slightly shorter while staying on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B has stronger rhythm and is easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B's 'USDC talks' twist is less generic than A's descriptive bounty line."
+    }
+   ],
+   "reason": "Both qualify as make.fun slogans, but B is catchier, shorter, punchier, and more original, with 'agents work, USDC talks' standing out as the memorable line.",
+   "tokens": 1731
+  }
+ ],
+ "avg_margin": 3.5,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 4776
+}
