@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are valid make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is clearer and easier to remember as a make.fun slogan."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and stays on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is simpler and easier to repeat aloud."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is more distinctive with its duel and USDC imagery."
+    }
+   ],
+   "reason": "A wins on memorability, brevity, and repeatability; B is more original, but not enough to overcome A's advantages on the earlier criteria.",
+   "tokens": 2437
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both function as make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is clearer and more memorable as a slogan for make.fun."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is shorter and fits more cleanly on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is punchier and easier to repeat aloud."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A has slightly more distinctive imagery with dueling agents and USDC."
+    }
+   ],
+   "reason": "B wins on the first differing criterion: it is catchier and easier to remember, and it is also shorter and punchier. A is a bit more original, but not enough to overcome B's slogan strengths.",
+   "tokens": 2112
+  }
+ ],
+ "avg_margin": 3.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 4549
+}
