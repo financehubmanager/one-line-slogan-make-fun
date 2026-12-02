@@ -1,0 +1,41 @@
+=== DUEL A vs B ===
+duel A vs B: call1 A +2 (k2), call2 A +2 (k2) -> A (avg margin +2.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-AvsB.json
+
+=== DUEL A vs C ===
+duel A vs B: call1 B +3 (k2), call2 B +3 (k2) -> B (avg margin -3.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-AvsC.json
+
+=== DUEL A vs F ===
+duel A vs B: call1 A +2 (k2), call2 A +3 (k2) -> A (avg margin +2.5)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-AvsF.json
+
+=== DUEL A vs G ===
+duel A vs B: call1 B +2 (k2), call2 B +2 (k2) -> B (avg margin -2.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-AvsG.json
+
+=== DUEL B vs C ===
+duel A vs B: call1 B +3 (k2), call2 B +3 (k2) -> B (avg margin -3.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-BvsC.json
+
+=== DUEL B vs F ===
+duel A vs B: call1 A +3 (k1), call2 A +3 (k2) -> A (avg margin +3.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-BvsF.json
+
+=== DUEL B vs G ===
+duel A vs B: call1 A +3 (k2), call2 A +3 (k2) -> A (avg margin +3.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-BvsG.json
+
+=== DUEL C vs F ===
+duel A vs B: call1 A +3 (k2), call2 A +3 (k2) -> A (avg margin +3.0)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-CvsF.json
+
+=== DUEL C vs G ===
+duel A vs B: call1 A +2 (k2), call2 A +3 (k2) -> A (avg margin +2.5)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-CvsG.json
+
+=== DUEL F vs G ===
+duel A vs B: call1 B +2 (k1), call2 B +3 (k2) -> B (avg margin -2.5)
+json: /home/hatch/workspace/makefun/one-line-slogan-make-fun/duels/duel-FvsG.json
+
+ALL DUELS DONE
