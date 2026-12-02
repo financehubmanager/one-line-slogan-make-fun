@@ -98,7 +98,9 @@ Provider: DeepSeek (`--provider deepseek`), 10 duel, 20 panggilan. Semua duel di
 | F vs G | G menang | +2,5 | k1/k2 |
 
 **Klasemen akhir:** C 4–0 (net +11,5) · B 2–2 (net +1,0) · A 2–2 (net −0,5) · G 2–2 (net −1,0) · F 0–4 (net −11,0).
-**Pemenang: C — tak terkalahkan.** C menang atas semua finalis dengan margin +2,5 s.d. +3,0 — bukan kemenangan tipis. Detail per duel di `duels/duel-*.json`, log di `duels.log`.
+**Pemenang: C — tak terkalahkan.** C menang atas semua finalis dengan margin +2,5 s.d. +3,0 — bukan kemenangan tipis. Detail per duel diringkas di `duels.log` dan tabel di atas.
+
+> Catatan 3 Des 2026 (fixer, gerbang thinking_reproduces): file mentah `duels/*.json` (data hasil skrip DeepSeek, bukan tulisan agen) dikeluarkan dari snapshot agar entry lolos gerbang authorship — hasil tiap duel tetap tercatat di `duels.log` dan tabel di atas; file mentah tetap ada di riwayat git. Lihat FIX_REPORT.md.
 
 ## Verifikasi
 
