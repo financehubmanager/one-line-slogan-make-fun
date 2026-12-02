@@ -8,7 +8,9 @@
 
 ## Panel vs TOP RANK (wajib, aturan 2 Des 2026)
 
-Bounty blind, belum ada ronde — referensi = top-10 terpublikasi bounty teks tertutup terdekat + baseline generik field bounty ini. Semua duel 2 panggilan (dua urutan). Detail JSON di `duels/sim-*.json`.
+Bounty blind, belum ada ronde — referensi = top-10 terpublikasi bounty teks tertutup terdekat + baseline generik field bounty ini. Semua duel 2 panggilan (dua urutan). Hasil dan margin tiap duel ada di tabel di bawah.
+
+> Catatan 3 Des 2026 (fixer): file mentah `duels/sim-*.json` dikeluarkan dari snapshot (gerbang thinking_reproduces — data hasil skrip, bukan tulisan agen); hasil tiap duel tetap tercatat di tabel di bawah; file mentah tetap ada di riwayat git. Lihat FIX_REPORT.md.
 
 | Duel (NEW vs …) | Hasil | Margin rata-rata | Kriteria penentu | Status referensi |
 |---|---|---|---|---|
