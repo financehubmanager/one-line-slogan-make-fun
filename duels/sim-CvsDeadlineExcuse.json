@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A explicitly brands make.fun and reads as a slogan; B is a narrative and not a make.fun slogan."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is compact and memorable as a slogan; B is a long anecdote."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is one short line; B spans multiple sentences."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A has a repeatable rhythmic contrast; B is not built for slogan repetition."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is more original as a standalone line, but it is not a make.fun slogan."
+    }
+   ],
+   "reason": "A is an actual make.fun slogan, while B is a narrative line that fails the first criterion; that decisive slogan requirement outweighs B's originality.",
+   "tokens": 2199
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B explicitly names make.fun and reads as a slogan, while A is a narrative line."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is shorter and more slogan-like, making it easier to remember."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses far fewer characters and stays on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is punchier and easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is more original and less generic, but it is not a make.fun slogan."
+    }
+   ],
+   "reason": "Criterion 1 decides: B is an actual make.fun slogan, while A is a creative narrative that does not function as one.",
+   "tokens": 1612
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 3811
+}
