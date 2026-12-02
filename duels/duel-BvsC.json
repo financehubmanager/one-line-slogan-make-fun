@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are valid make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is catchier and more memorable due to its parallel work/talks structure."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses fewer characters while staying on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is punchier and easier to repeat aloud."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A feels more specific, while B adapts the familiar 'money talks' idiom."
+    }
+   ],
+   "reason": "B wins first on catchiness and memorability, and it also beats A on brevity and punchiness. A's clearer value proposition and slightly more original phrasing do not outweigh B's stronger slogan qualities.",
+   "tokens": 1879
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both read as valid make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is catchier and more memorable with its parallel 'work/talks' wordplay."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and uses fewer characters while staying on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is punchier and easier to repeat because of its compact rhythm."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A feels more original through the 'USDC talks' twist, while B is more generic."
+    }
+   ],
+   "reason": "Both qualify as make.fun slogans, but A wins on the first differing criterion: it is catchier and more memorable, and it also beats B on brevity, punchiness, and originality.",
+   "tokens": 1267
+  }
+ ],
+ "avg_margin": -3.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 3146
+}
