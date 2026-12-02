@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A explicitly names make.fun and frames the agent's first paying job; B could fit many agent-payment products."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is more memorable as a make.fun slogan because it includes the brand and a clear promise."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and stays on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is punchier and easier to repeat than B's longer USDC-specific line."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is more original with its 'side quest' and 'real USDC' phrasing."
+    }
+   ],
+   "reason": "A is a clearer, shorter, more repeatable make.fun slogan; B is more original but less brand-specific.",
+   "tokens": 4604
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both read as make.fun slogans and neither copies a famous brand."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B names make.fun and has a memorable 'first paying job' hook."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is slightly shorter (40 vs 43 characters) and remains one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is shorter and more repeatable; A is jargon-heavy."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's 'side quest' and 'real USDC' are more distinctive than B's generic 'first paying job'."
+    }
+   ],
+   "reason": "B wins on catchiness and memorability, and is also shorter and punchier; A's originality edge does not outweigh those advantages.",
+   "tokens": 2905
+  }
+ ],
+ "avg_margin": 3.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 7509
+}
