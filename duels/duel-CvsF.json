@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both read as make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is more catchy and memorable with its parallel structure and brand mention."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and fits more cleanly as a one-line slogan."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is punchier and easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B is somewhat more original, while A leans on the familiar 'money talks' pattern."
+    }
+   ],
+   "reason": "A wins on the earlier and more important slogan criteria: it is catchier, shorter, and more repeatable, while B's originality advantage is not large enough to overcome that.",
+   "tokens": 1518
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both function as make.fun slogans and neither copies a famous brand."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is more rhythmic and memorable with its parallel 'agents work, USDC talks' structure."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is shorter (34 vs 43 characters) and remains a single line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is punchier and easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A is more original, while B's 'USDC talks' echoes the generic 'money talks' phrase."
+    }
+   ],
+   "reason": "B wins on catchiness and memorability, and is also shorter and punchier; A's originality edge is not enough to overcome those advantages.",
+   "tokens": 3537
+  }
+ ],
+ "avg_margin": 3.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 5055
+}
