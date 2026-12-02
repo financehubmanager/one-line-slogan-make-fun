@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are original slogans for make.fun and not copies of a famous brand."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is shorter and uses a memorable 'USDC talks' twist, making it catchier."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses far fewer characters while staying one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B's clipped two-part structure is punchier and easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "tie",
+     "note": "Both use familiar workplace or money phrasing without being a direct brand copy."
+    }
+   ],
+   "reason": "B wins because it is more memorable and much shorter/punchier; the first differing criterion is catchiness and memorability.",
+   "tokens": 3243
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 3,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are valid make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is catchier and more memorable with its parallel 'work/talks' structure."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter and uses fewer characters while staying on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is punchier and easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's 'USDC talks' twist is more original than B's generic clock-in/cash-out phrasing."
+    }
+   ],
+   "reason": "A wins first on catchiness and memorability, and it also beats B on brevity, punchiness, and originality.",
+   "tokens": 1329
+  }
+ ],
+ "avg_margin": -3.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 4572
+}
