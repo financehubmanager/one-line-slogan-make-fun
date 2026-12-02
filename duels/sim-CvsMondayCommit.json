@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "A",
+     "note": "A is a make.fun slogan; B is an incident/commit message, not a slogan."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A is concise and memorable; B is a long narrative."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is much shorter and one line; B is lengthy."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A is punchy and repeatable; B is not slogan-like."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A offers a specific make.fun line; B is original but not a slogan."
+    }
+   ],
+   "reason": "Criterion 1 decides: A is a slogan for make.fun, while B is not a slogan at all. A also wins on brevity, memorability, and punchiness.",
+   "tokens": 1227
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 5,
+   "deciding_criterion": 1,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "B",
+     "note": "B is a clear make.fun slogan; A is an incident-report joke, not a slogan."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is short and memorable; A is a long narrative."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B uses far fewer characters and stays on one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is punchy and easy to repeat; A is not slogan-like."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B has a distinctive agent/USDC phrasing; A is original but not a slogan."
+    }
+   ],
+   "reason": "Entry B is an actual slogan for make.fun, while Entry A is a long incident-report joke rather than a slogan. Criterion 1 therefore clearly decides for B.",
+   "tokens": 1083
+  }
+ ],
+ "avg_margin": 5.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 2310
+}
