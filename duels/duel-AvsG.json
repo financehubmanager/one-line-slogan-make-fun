@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are original slogans for make.fun and not copies of famous brands."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B is more distinctive and memorable, tying agents, USDC, and scorekeeping to make.fun."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is slightly shorter and remains a single line."
+    },
+    {
+     "criterion": 4,
+     "winner": "A",
+     "note": "A's 'clock in and cash out' is more rhythmic and repeatable."
+    },
+    {
+     "criterion": 5,
+     "winner": "B",
+     "note": "B avoids the generic 'clock in/cash out' idiom and is more original."
+    }
+   ],
+   "reason": "B wins on catchiness and memorability, and is also more original; A is punchier but not enough to overcome.",
+   "tokens": 6795
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "B",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are valid make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A's 'duel for USDC' and 'keeps score' create a more distinctive, memorable image."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is one character shorter while remaining a single line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B's 'clock in and cash out' is more rhythmic and repeatable."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A avoids the generic workplace phrasing used in B."
+    }
+   ],
+   "reason": "A wins the first differing criterion because its agent-duel and scorekeeping imagery is more distinctive and memorable for make.fun; B is punchier but more generic.",
+   "tokens": 5360
+  }
+ ],
+ "avg_margin": -2.0,
+ "winner": "B",
+ "n_calls": 2,
+ "total_tokens": 12155
+}
