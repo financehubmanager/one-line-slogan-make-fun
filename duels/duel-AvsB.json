@@ -1,0 +1,86 @@
+{
+ "x": "A",
+ "y": "B",
+ "calls": [
+  {
+   "order": [
+    "A",
+    "B"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are original slogans for make.fun and neither copies a famous brand."
+    },
+    {
+     "criterion": 2,
+     "winner": "A",
+     "note": "A has a rhythmic, parallel 'clock in / cash out' hook that is more memorable."
+    },
+    {
+     "criterion": 3,
+     "winner": "B",
+     "note": "B is shorter and uses fewer characters."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is more concise and therefore easier to repeat."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's work-and-earn phrasing is fresher than B's generic 'first paying job'."
+    }
+   ],
+   "reason": "A wins the first differing criterion, catchiness/memorability, because its 'clock in and cash out' parallel is more distinctive; B's shorter length does not outweigh that.",
+   "tokens": 3048
+  },
+  {
+   "order": [
+    "B",
+    "A"
+   ],
+   "winner": "A",
+   "margin": 2,
+   "deciding_criterion": 2,
+   "per_criterion": [
+    {
+     "criterion": 1,
+     "winner": "tie",
+     "note": "Both are valid make.fun slogans and neither copies a famous brand line."
+    },
+    {
+     "criterion": 2,
+     "winner": "B",
+     "note": "B has a stronger rhythm and is easier to remember with its parallel phrasing."
+    },
+    {
+     "criterion": 3,
+     "winner": "A",
+     "note": "A is shorter by a few characters while remaining one line."
+    },
+    {
+     "criterion": 4,
+     "winner": "B",
+     "note": "B is punchier and easier to repeat due to the clock in/cash out structure."
+    },
+    {
+     "criterion": 5,
+     "winner": "A",
+     "note": "A's agent-first-paying-job angle feels fresher than B's familiar clock in/cash out phrase."
+    }
+   ],
+   "reason": "B wins on the first differing criterion, catchiness and memorability, and its punchier repeatable phrasing outweighs A's slight edge in brevity and originality.",
+   "tokens": 3376
+  }
+ ],
+ "avg_margin": 2.0,
+ "winner": "A",
+ "n_calls": 2,
+ "total_tokens": 6424
+}
